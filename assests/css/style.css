@@ -1,0 +1,81 @@
+body{
+    font-family: poppins;
+    color: #0d0b35;
+    background-color: #e9e8f3;
+}
+
+nav{
+    border: 1px solid #211c84;
+    background-color: #373390;
+    margin: 5px;
+}
+
+.nav1{
+    margin-top: 25px;
+    margin-right: 20px;
+}
+
+section, footer{
+    border: 1px solid #bcbbda;
+    margin: 5px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.hero{
+    margin: 5px;
+    background-color: #d3d2e6;
+}
+p{
+    text-align: justify;
+    margin: 5px;
+    font-size: 15px;
+}
+
+.news_segment{
+    border: 1px solid #d3d2e6;
+    padding: 15px;
+    background-color: #d3d2e6;
+    border-radius: 5px;
+}
+
+.event_desc{
+    padding: 10px;
+    border: 1px solid #bcbbda;
+    border-radius: 15px;
+    margin: 10px;
+    margin-left: 0px;
+}
+
+button{
+    padding: 15px;
+    font-size: 16px;
+    border: 1px solid #d3d2e6;
+    border-radius: 10px;
+    background-color: #6460a9;
+}
+
+.achievement{
+    border: 1px solid #d3d2e6;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.events{
+    border-width: 3px;
+}
+
+img{
+    border-radius: 8px;
+}
+
+.form_table{
+    padding: 50px;
+    padding-bottom: 15px;
+}
+
+.btn_submit{
+    margin-left: 50px; 
+    margin-bottom: 25px;
+    padding: 10px;
+}
